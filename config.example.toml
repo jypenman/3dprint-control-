@@ -1,0 +1,22 @@
+# ~/.3dprint-control/config.toml  (every line is optional; these are the defaults)
+prints_folder = "~/Library/Mobile Documents/com~apple~CloudDocs/3D Prints Share"
+merged_subfolder = "Merged"     # merged jobs go in "3D Prints Share/Merged"
+
+printer_host = ""               # the Adventurer 3's IP address, e.g. "192.168.1.50"
+printer_port = 8899
+
+# Flashforge Adventurer 3
+bed_x = 150
+bed_y = 150
+bed_z = 150
+
+# How far the print head reaches from the nozzle tip, in mm. 25 is a GUESS:
+# measure your head and put the real numbers here.
+head_left = 25
+head_right = 25
+head_front = 25
+head_back = 25
+
+max_existing_height = 40        # refuse to add parts once the paused part is taller than this
+part_gap = 2                    # minimum gap between new parts and the paused part
+readahead_bytes = 0             # how far the printer's byte counter runs ahead (found in the first test)

@@ -1,0 +1,5 @@
+numpy
+shapely
+trimesh
+matplotlib
+tomli; python_version < "3.11"
