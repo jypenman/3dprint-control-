@@ -40,7 +40,7 @@ line up with the original's (slice them with the same layer height and first-lay
 
 ## Install (on the Mac)
 ```
-cd ~/Documents/GitHub/3dprint-control
+cd ~/Documents/GitHub/3dprint-control-
 ./install.sh                      # own Python environment in ~/.3dprint-control, runs the tests
 3dprint-control demo              # demo merge + pictures, no printer
 ```
