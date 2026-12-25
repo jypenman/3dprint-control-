@@ -69,7 +69,7 @@ documentation.
 | `.gx` header layout | Writing files the printer accepts. | Checked on read; plain G-code also works. Shared with the 3mf-to-gx translator later. |
 | Size of the head around the nozzle | Size of the no-go zone. | 25 mm each way is a guess: measure and set `head_left/right/front/back`. |
 
-## First real test (only with Josh watching)
+## First real test (only with someone watching the printer)
 1. Read-only: `3dprint-control status` while a normal print runs, to record what `M27`, `M114`,
    `M119` really return.
 2. Empty bed: watch what the platform does on homing and on Stop.
