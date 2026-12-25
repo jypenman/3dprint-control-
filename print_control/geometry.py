@@ -25,7 +25,7 @@ class HeadBox:
     """How far the print head reaches from the nozzle tip, in mm.
 
     The defaults are a cautious GUESS for the Adventurer 3 (metal shroud plus
-    the fan duct).  Josh should measure from the nozzle tip to the outermost
+    the fan duct).  Measure from the nozzle tip to the outermost
     edge of the head in each direction and put the real numbers here.
     "-X" is toward the left of the bed, "+Y" toward the back.
     """

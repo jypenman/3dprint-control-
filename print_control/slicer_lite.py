@@ -2,7 +2,7 @@
 
 It turns STL meshes into simple Adventurer 3 style G-code: two perimeters and
 a diagonal line infill per layer, absolute E, coordinates centred on 0,0.
-It is NOT meant to print well; Josh would slice real parts in FlashPrint or
+It is NOT meant to print well; slice real parts in FlashPrint or
 OrcaSlicer.  It exists so the merge tool can be tested on real shapes
 without needing a full slicer installed.
 """

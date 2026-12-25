@@ -2,7 +2,7 @@
 
 A .gx file is a small binary header, an 80x60 BMP thumbnail, then ordinary
 G-code text.  The layout below is the community's reverse-engineered one; it
-is NOT confirmed against one of Josh's own files yet.  `read_gx` checks that
+is NOT confirmed against a real FlashPrint file yet.  `read_gx` checks that
 the offsets are self-consistent and raises if they are not, so a wrong guess
 fails loudly instead of silently producing garbage.
 

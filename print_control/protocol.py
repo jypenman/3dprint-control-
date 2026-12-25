@@ -2,7 +2,7 @@
 
 Based on community write-ups (Parallel-7 flashforge-api-docs, take4-blue,
 Slugger2k/FlashForgePrinterApi), not on FlashForge documentation, and not
-yet tried against Josh's printer.  Commands are text lines starting with "~"
+yet tried against a real printer.  Commands are text lines starting with "~"
 and ending in CRLF; replies end with a line "ok".
 
 Nothing in this module runs on its own.  Every command that changes what

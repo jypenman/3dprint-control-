@@ -1,7 +1,7 @@
 """End-to-end run against the simulated printer (no real printer involved).
 
 1. The simulated Adventurer 3 starts printing the demo vase.
-2. "Josh decides to add parts" at about 11 mm.
+2. "You decide to add parts" at about 11 mm.
 3. The tool pauses at the next layer change, reads where it stopped, stops
    the job, builds the merged file, uploads it and starts it.
 4. Checks: the resume layer is the one the printer really stopped in, the
@@ -40,7 +40,7 @@ def run(verbose=True):
     host, port = sim.address
     log = []
     with FlashForgeClient(host, port, allow_control=True, log=log.append) as c:
-        # wait until the print is past ~11 mm, as if Josh walked up then
+        # wait until the print is past ~11 mm, as if you walked up then
         z11 = next(l for l in orig.layers if l.z >= 11.0)
         while c.progress().byte - gstart < orig.lines[z11.start].offset:
             time.sleep(0.05)
